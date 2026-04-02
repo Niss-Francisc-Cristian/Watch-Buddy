@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WatchBuddy</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-image: url("background2.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            padding-top: 100px;
+            margin: 0;
+        }
+
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 10px 20px;
+            z-index: 1000;
+        }
+
+        .header img {
+            width: 100px;
+            height: auto;
+        }
+
+        .header h1 {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .home-content {
+            margin-top: 50px;
+            text-align: center;
+            color: white;
+        }
+
+        .home-content h1 {
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .home-content h2 {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .btn-confirm {
+            background-color: black;
+            border-color: black;
+            color: white;
+            font-size: 14px;
+            padding: 10px 20px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .btn-confirm:hover {
+            background-color: #333; 
+            color: #f0f0f0; 
+        }
+
+        .btn-create-account,
+        .btn-signin {
+            font-size: 14px;
+            padding: 5px 15px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-2">
+                    <a href="homenoaccount.html"><img src="logo.png" alt="Logo"></a>
+                </div>
+                <div class="col-8 text-center">
+                    <h1>WatchBuddy</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container home-content">
+        <div class="row">
+            <div class="col-md-12">
+                <h1>Find Friends, Share Movies, Create Moments.</h1>
+                <a href="signup.php" class="btn btn-confirm btn-create-account">Create an Account</a>
+                <p>or, if you already have an account</p>
+                <a href="signin.php" class="btn btn-confirm btn-signin">Sign In</a>
+            </div>
+        </div>
+    </div>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
